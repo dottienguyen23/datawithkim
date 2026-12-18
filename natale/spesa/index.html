@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đi chợ Giáng sinh</title>
+<meta name="claude:search" content="A bilingual Vietnamese and Italian shopping list for a Christmas lunch, shown as tappable cards grouped by supermarket aisle. Tap a card to tick it off; a progress bar counts what is left. Looks like a festive grocery checklist in pine green and red.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1a14);--ink:light-dark(#13261c,#eaf2ec);--pine:#14432f;--pine2:light-dark(#e6efe9,#16291f);--red:#c8102e;--muted:light-dark(#5b6b61,#9db2a5);--card:light-dark(#ffffff,#13241b);--line:light-dark(#d5e0d8,#26402f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--pine);color:#fff;padding:28px 16px 22px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+header .wrap{padding:0}
+h1{font-size:clamp(30px,6vw,46px);line-height:1.05;margin:0 0 6px;font-weight:800}
+.it{font-style:italic;color:var(--muted)}
+header .it{color:#c9ddd0;font-size:17px;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.meta span{background:rgba(255,255,255,.12);border-radius:99px;padding:5px 12px;font-size:14px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+.bar .wrap{display:flex;align-items:center;gap:12px}
+.track{flex:1;height:10px;background:var(--pine2);border-radius:99px;overflow:hidden}
+.fill{height:100%;background:var(--red);width:0;transition:width .25s}
+#count{font-weight:600;font-size:15px;white-space:nowrap}
+button{font:inherit;cursor:pointer}
+#hide,#reset{min-height:44px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:0 12px;font-size:14px}
+button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+section{margin:28px 0 8px}
+h2{font-size:22px;margin:0;line-height:1.2}
+h2+.it{margin:2px 0 12px;font-size:15px}
+.note{background:var(--pine2);border-radius:14px;padding:12px 14px;margin:0 0 12px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
+.c{display:flex;gap:12px;align-items:flex-start;text-align:start;width:100%;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:16px;padding:14px;min-height:44px}
+.c:hover{border-color:var(--pine)}
+.box{flex:none;width:26px;height:26px;border-radius:8px;border:2px solid var(--pine);display:grid;place-items:center;margin-top:2px}
+:root[data-theme=dark] .box{border-color:#7fb293}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .box{border-color:#7fb293}}
+.box svg{width:16px;height:16px;opacity:0}
+.c .vn{font-weight:600;font-size:17px;line-height:1.3;display:block}
+.c .itn{display:block;font-style:italic;color:var(--muted);font-size:15px;line-height:1.35}
+.q{display:inline-block;margin-top:8px;background:var(--pine2);border-radius:8px;padding:3px 9px;font-size:14px;font-weight:600}
+.q i{font-weight:400}
+.x{display:block;margin-top:8px;font-size:14px;line-height:1.4}
+.x b{color:var(--red)}
+.c.on{background:var(--pine2);border-color:transparent}
+.c.on .box{background:var(--red);border-color:var(--red)}
+.c.on .box svg{opacity:1}
+.c.on .vn{text-decoration:line-through;opacity:.6}
+.hide .c.on{display:none}
+.red{color:var(--red)}
+footer{margin:36px 0 40px;padding-top:16px;border-top:1px solid var(--line);font-size:15px}
+@media(prefers-reduced-motion:reduce){.fill{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<p style="margin:0 0 10px"><a href="../" style="color:#c9ddd0">← Kế hoạch · Piano</a></p>
+<h1>Đi chợ Giáng sinh</h1>
+<p class="it">Spesa per il pranzo di Natale</p>
+<div class="meta"><span>Trưa 25/12, 12:00 · <i>pranzo ore 12</i></span><span>6 người · <i>6 persone</i></span><span>Iper Tosano, Colle Umberto</span><span>Mua Chủ nhật 20/12 · <i>domenica 20/12</i></span></div>
+</div></header>
+<div class="bar"><div class="wrap">
+<div class="track"><div class="fill" id="fill"></div></div>
+<span id="count"></span>
+<button id="hide" aria-pressed="false">Ẩn đồ đã mua</button>
+<button id="reset">Làm lại</button>
+</div></div>
+<main class="wrap" id="list"></main>
+<footer class="wrap">
+<strong>Chi phí ước tính khoảng €105–135</strong> <span class="it">· Costo indicativo €105–135</span><br><span class="it">Hải sản €27–42 · thịt €18–22 · rau củ €14–16 · đồ khô €22–25 · đồ châu Á €25–30</span><br>
+<span class="it">Cá chiên (frittura) do người khác mang, không cần mua · La frittura la porta qualcun altro.</span><br><br>
+<a href="../">← Về trang kế hoạch · Torna al piano</a>
+</footer>
+<script>
+{
+const S=[
+{t:"Iper Tosano: rau củ quả",i:"Frutta e verdura",items:[
+["cipollotti","Hành lá","Cipollotti","3 bó","3 mazzi"],
+["scalogni","Hành tím","Scalogni","8 củ","8"],
+["aglio","Tỏi","Aglio","2 củ","2 teste"],
+["patata","Khoai lang","Patata dolce","1 củ nhỏ, ~150 g","1 piccola, ~150 g"],
+["carote","Cà rốt","Carote","2 củ","2"],
+["cipolla","Hành tây","Cipolla bianca","1 củ","1","Xào sơ cho nhân chả giò · <i>per il ripieno degli involtini</i>"],
+["lattuga","Xà lách","Lattuga","1 cây","1 cespo"],
+["menta","Bạc hà","Menta","1 bó","1 mazzetto"],
+["mango","Xoài còn cứng, hơi xanh","Mango sodo, non maturo","2 trái","2","Để bào sợi · <i>da tagliare a julienne</i>"],
+["ananas","Thơm (dứa)","Ananas","1 trái lớn 1,5–2 kg","1 grande, 1,5–2 kg","Lá đẹp, để chẻ đôi · <i>con un bel ciuffo</i>"],
+["lime","Chanh xanh","Lime","6 trái","6"],
+["limone","Chanh vàng (tuỳ chọn)","Limone (facoltativo)","1 trái","1"]]},
+{t:"Iper Tosano: quầy thịt",i:"Macelleria",items:[
+["macinato","Thịt heo xay","Macinato di maiale","750 g","750 g","Chả giò 250 g · hoành thánh 200 g · mực 300 g"],
+["costine","Sườn heo nấu nước dùng","Costine di maiale per brodo","1 hộp 6 cục","1 vaschetta da 6 pezzi","Mỗi người 1 cục, bỏ đông được · <i>1 a persona, si può congelare</i>"],
+["porchetta","Porchetta thái lát","Porchetta affettata","100 g","100 g","Quầy thịt nguội, cho 6 cuốn gỏi cuốn · <i>banco gastronomia, per 6 involtini freschi</i>"],
+["salsiccia","Xúc xích salsiccia","Salsiccia","1 cây, ~100 g","1, ~100 g","Cho 6 cuốn gỏi cuốn · <i>per 6 involtini freschi</i>"],
+["lardo","Mỡ heo","Lardo","50 g","50 g"],
+["mortadella","Mortadella","Mortadella","150 g, 1 lát dày ~1 cm","150 g, una fetta spessa ~1 cm","Thái hạt lựu cho cơm chiên thơm · <i>a cubetti per il riso all'ananas</i>"]]},
+{t:"Iper Tosano: đồ khô và tủ lạnh",i:"Dispensa e banco frigo",items:[
+["riso","Gạo","Riso","300 g","300 g"],
+["uova","Trứng","Uova","3 quả","3"],
+["surgelati","Đậu Hà Lan, cà rốt, bắp đông lạnh","Piselli, carote e mais surgelati","1 gói 300 g","1 confezione da 300 g"],
+["burro","Bơ đậu phộng","Burro di arachidi","1 hũ nhỏ","1 vasetto piccolo"],
+["arachidi","Đậu phộng rang không muối","Arachidi tostate non salate","100 g","100 g"],
+["cipollafritta","Hành phi","Cipolla o scalogno fritto","1 hũ","1 barattolo"],
+["amido","Bột bắp","Amido di mais (maizena)","1 gói","1 confezione"],
+["olio","Dầu chiên","Olio di semi di arachide","3 lít","3 litri"],
+["stuzzicadenti","Tăm tre","Stuzzicadenti","1 hộp","1 scatola","Để gài miệng mực · <i>per chiudere i calamari</i>"],
+["dispensa","Đường, muối, tiêu","Zucchero, sale, pepe","Xem nhà còn không","Controllare a casa"]]},
+{t:"Iper Tosano: quầy cá",i:"Pescheria",note:"<b class='red'>Mua Chủ nhật 20/12, về nhà cho vào ngăn đá ngay.</b> <span class='it'>Domenica 20/12: a casa subito in freezer.</span>",items:[
+["calamari","Mực ống","Calamari","6 con, ~100 g/con","6, ~100 g l'uno","Thân dài bằng lòng bàn tay (10–12 cm), ngang 2 ngón tay · <i>lunghi come il palmo, larghi 2 dita</i><br><br>Nói với quầy: <b>“6 calamari nostrani interi da ripieno, circa 100 grammi l'uno, puliti ma con il sacco intero e i tentacoli a parte.”</b><br><br>Không có tươi thì lấy đông lạnh: <i>calamari interi</i> hoặc <i>tubi di calamaro</i>. Tránh <i>seppie, calamaretti, totani, anelli, tranci</i>."],
+["gamberi","Tôm","Gamberi","~1 kg còn vỏ","~1 kg con il guscio","= 600 g đã lột · <i>600 g sgusciati</i><br>Gỏi cuốn 300 g · hoành thánh 100 g · cơm chiên 200 g"]]},
+{t:"Đồ châu Á",i:"Prodotti asiatici",note:"Tìm ở kệ đồ châu Á của Tosano trước, thiếu thì mua ở tiệm châu Á. <span class='it'>Prima lo scaffale etnico di Tosano, il resto al negozio asiatico.</span>",items:[
+["cartariso","Bánh tráng cuốn","Carta di riso","1 gói, 22 cm","1 confezione, 22 cm"],
+["sfogliainv","Vỏ chả giò","Sfoglia per involtini primavera","1 gói","1 confezione"],
+["sweetchili","Nước chấm chua ngọt đóng chai","Salsa agrodolce al peperoncino (sweet chili)","1 chai","1 bottiglia","Cho chả giò và mực chiên · <i>per involtini e calamari</i>"],
+["wonton","Vỏ hoành thánh","Sfoglia per wonton","1 gói","1 confezione"],
+["vermicelli","Bún khô","Vermicelli di riso","1 gói 200 g","1 confezione da 200 g"],
+["pesce","Nước mắm","Salsa di pesce","1 chai (nếu nhà hết)","1 bottiglia (se finita)"],
+["hoisin","Tương hoisin","Salsa hoisin","1 lọ","1 vasetto"],
+["spezie","Ngũ vị hương","Cinque spezie cinesi","1 gói","1 bustina","Xào salsiccia · <i>per la salsiccia</i>"],
+["agliofritto","Tỏi phi (tuỳ chọn)","Aglio fritto (facoltativo)","1 hũ","1 barattolo"],
+["erbe","Húng quế Thái, ngò","Basilico thai, coriandolo","Nếu có","Se ci sono"],
+["peperoncino","Ớt tươi","Peperoncino fresco","1 ít","Un po'"]]}
+];
+const K="natale-spesa-v1";
+let on={};try{on=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+const tick='<svg viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8.5l3.2 3L13 4.5"/></svg>';
+const list=document.getElementById("list");
+list.innerHTML=S.map(s=>`<section><h2>${s.t}</h2><p class="it">${s.i}</p>${s.note?`<p class="note">${s.note}</p>`:""}<div class="grid">${s.items.map(([id,vn,it,q,qi,x])=>`<button class="c${on[id]?" on":""}" id="c-${id}" data-id="${id}" aria-pressed="${!!on[id]}"><span class="box">${tick}</span><span><span class="vn">${vn}</span><span class="itn">${it}</span><span class="q">${q}${qi&&qi!==q?` · <i>${qi}</i>`:""}</span>${x?`<span class="x">${x}</span>`:""}</span></button>`).join("")}</div></section>`).join("");
+const all=S.flatMap(s=>s.items.map(r=>r[0]));
+function upd(){const n=all.filter(i=>on[i]).length;document.getElementById("count").textContent=`${n}/${all.length} đã mua`;document.getElementById("fill").style.width=(n/all.length*100)+"%";try{localStorage.setItem(K,JSON.stringify(on))}catch(e){}window.claude?.hot?.snapshot?.(()=>({on}))}
+list.addEventListener("click",e=>{const b=e.target.closest(".c");if(!b)return;const id=b.dataset.id;on[id]=!on[id];b.classList.toggle("on",on[id]);b.setAttribute("aria-pressed",on[id]);upd()});
+document.getElementById("hide").addEventListener("click",e=>{const h=document.body.classList.toggle("hide");e.currentTarget.setAttribute("aria-pressed",h);e.currentTarget.textContent=h?"Hiện tất cả":"Ẩn đồ đã mua"});
+document.getElementById("reset").addEventListener("click",()=>{on={};document.querySelectorAll(".c").forEach(b=>{b.classList.remove("on");b.setAttribute("aria-pressed","false")});upd()});
+window.claude?.hot?.ready?.(d=>{if(d?.on){on=d.on;document.querySelectorAll(".c").forEach(b=>{b.classList.toggle("on",!!on[b.dataset.id])});upd()}});
+addEventListener("claude:export",e=>e.detail.setRows("#list",S.flatMap(s=>s.items.map(([id,vn,it,q,qi])=>({"Khu":s.t,"Món":vn,"Italiano":it,"Số lượng":q,"Quantità":qi,"Đã mua":on[id]?"✓":""})))));
+upd();
+}
+</script>
+</body>
+</html>

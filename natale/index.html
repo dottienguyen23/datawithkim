@@ -104,12 +104,12 @@ footer{margin:36px 0 40px;padding-top:16px;border-top:1px solid var(--line);font
 <main class="wrap">
 <section id="mon"><h2><span class="v">Món ăn</span><span class="i">Il menù</span></h2><p class="it"><span class="v">Cá chiên (frittura) do người khác mang</span><span class="i">La frittura di pesce la porta qualcun altro</span></p><div class="grid" id="dishes"></div></section>
 <section id="cho"><h2><span class="v">Đi chợ Chủ nhật 20/12</span><span class="i">La spesa, domenica 20/12</span></h2><p class="it">Iper Tosano, Colle Umberto · <span class="v" style="display:inline">khoảng</span><span class="i" style="display:inline">circa</span> €105–135</p>
-<p class="note"><span class="v">Hải sản và thịt về là cho vào ngăn đá ngay.</span><span class="i">Pesce e carne subito in freezer a casa.</span></p>
+<p class="note"><span class="v">Muốn tick từng món khi đi chợ thì mở <a href="spesa/">danh sách đi chợ bấm được</a>. Hải sản và thịt về là cho vào ngăn đá ngay.</span><span class="i">Per spuntare gli articoli al supermercato apri la <a href="spesa/">lista della spesa</a>. Pesce e carne subito in freezer a casa.</span></p>
 <div class="grid" id="shop"></div></section>
 <section id="stefano"><div class="house s"><h2><span class="v">Nhà Stefano</span><span class="i">A casa di Stefano</span></h2><p class="it"><span class="v">Cất đồ, rã đông, cuốn gỏi cuốn</span><span class="i">Mettere via, scongelare, involtini freschi</span></p><div class="grid" id="hs"></div></div></section>
 <section id="me"><div class="house m"><h2><span class="v">Nhà mẹ Stefano</span><span class="i">A casa della mamma di Stefano</span></h2><p class="it"><span class="v">Nấu ngày 24, ăn ngày 25</span><span class="i">Si cucina il 24, si mangia il 25</span></p><div class="grid" id="hm"></div></div></section>
 <section id="ngay25"><h2><span class="v">Ngày 25: từng giờ</span><span class="i">Il 25, ora per ora</span></h2><p class="it"><span class="v">Trong bữa ăn chỉ còn luộc hoành thánh</span><span class="i">Durante il pranzo restano solo i ravioli da bollire</span></p><div class="tl" id="tl"></div></section>
-<section id="tailieu"><h2><span class="v">Bản in</span><span class="i">Da stampare</span></h2><div class="links" style="margin-top:14px"><a class="lk" href="Ke-hoach-nau-Giang-sinh.pdf" target="_blank" rel="noopener"><b><span class="v">Kế hoạch PDF 2 trang</span><span class="i">Piano in PDF, 2 pagine</span></b><span><span class="v">Nhà Stefano / nhà mẹ Stefano</span><span class="i">Casa di Stefano / casa della mamma</span></span><em><span class="v">Mở →</span><span class="i">Apri →</span></em></a></div></section>
+<section id="tailieu"><h2><span class="v">Đi chợ và bản in</span><span class="i">Spesa e stampa</span></h2><div class="links" style="margin-top:14px"><a class="lk" href="spesa/"><b><span class="v">Danh sách đi chợ</span><span class="i">Lista della spesa</span></b><span><span class="v">Bấm để tick từng món trong siêu thị</span><span class="i">Da spuntare al supermercato</span></span><em><span class="v">Mở →</span><span class="i">Apri →</span></em></a><a class="lk" href="Ke-hoach-nau-Giang-sinh.pdf" target="_blank" rel="noopener"><b><span class="v">Kế hoạch PDF 2 trang</span><span class="i">Piano in PDF, 2 pagine</span></b><span><span class="v">Nhà Stefano / nhà mẹ Stefano</span><span class="i">Casa di Stefano / casa della mamma</span></span><em><span class="v">Mở →</span><span class="i">Apri →</span></em></a></div></section>
 </main>
 <footer class="wrap"><span class="v">Lịch theo cách A (rã đông 23, nấu 24). Giờ có thể đổi khi Stefano và mẹ chọn xong. Đi đường giữa hai nhà tạm tính 30 phút.</span><span class="i">Programma secondo l'opzione A (scongelare il 23, cucinare il 24). Gli orari possono cambiare dopo la scelta di Stefano e della mamma. Tragitto tra le due case stimato in 30 minuti.</span></footer>
 <script>
@@ -118,7 +118,7 @@ const $=i=>document.getElementById(i);
 const T=(v,i)=>`<span class="v">${v}</span><span class="i">${i}</span>`;
 const L=p=>Array.isArray(p)?T(p[0],p[1]):p;
 
-const NAV=[["mon","Món ăn","Menù"],["cho","Đi chợ","Spesa"],["stefano","Nhà Stefano","Casa di Stefano"],["me","Nhà mẹ","Casa della mamma"],["ngay25","Ngày 25","Il 25"],["tailieu","PDF","PDF"]];
+const NAV=[["mon","Món ăn","Menù"],["cho","Đi chợ","Spesa"],["stefano","Nhà Stefano","Casa di Stefano"],["me","Nhà mẹ","Casa della mamma"],["ngay25","Ngày 25","Il 25"],["tailieu","Spesa + PDF","Spesa + PDF"]];
 $("nav").innerHTML=NAV.map(([h,v,i])=>`<a href="#${h}">${T(v,i)}</a>`).join("");
 
 const DAYS=[
