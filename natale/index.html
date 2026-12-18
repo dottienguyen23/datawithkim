@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Giáng sinh 2026: tất cả kế hoạch</title>
+<meta name="claude:search" content="A one-page overview with a language switch and a printable PDF download, of a home-cooked Vietnamese Christmas lunch, in Vietnamese with Italian subtitles. Cards show the five-day schedule, the dishes, the shopping list by aisle, what happens at each house and the timeline for the lunch day, with links to the detailed pages. Pine green and red holiday cards.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1a14);--ink:light-dark(#13261c,#eaf2ec);--pine:#14432f;--pine2:light-dark(#e6efe9,#16291f);--red:#c8102e;--muted:light-dark(#5b6b61,#9db2a5);--card:light-dark(#ffffff,#13241b);--line:light-dark(#d5e0d8,#26402f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:64px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 16px}
+header{background:var(--pine);color:#fff;padding:28px 0 26px}
+h1{font-size:clamp(30px,6vw,48px);line-height:1.05;margin:0 0 6px;font-weight:800}
+.it{font-style:italic;color:var(--muted)}
+header .it{color:#c9ddd0;font-size:17px;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}
+.meta span{background:rgba(255,255,255,.12);border-radius:99px;padding:5px 12px;font-size:14px}
+.days{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:10px}
+.day{display:block;background:#fff;color:#13261c;border-radius:16px;padding:14px;text-decoration:none;border-top:6px solid var(--c)}
+.day:hover,.day:focus-visible{outline:3px solid #f2c14e;outline-offset:2px}
+.day b{display:block;font-size:22px;line-height:1.1}
+.day small{display:block;font-size:13px;color:#5b6b61;margin:2px 0 8px}
+.day span{display:block;font-size:15px;line-height:1.35}
+.day .w{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;background:#e6efe9;border-radius:8px;padding:2px 8px}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding:8px 16px}
+nav a{flex:none;min-height:40px;display:flex;align-items:center;padding:0 14px;border-radius:99px;color:var(--ink);text-decoration:none;font-size:15px;font-weight:600;background:var(--pine2)}
+nav a:focus-visible,a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+section{padding:30px 0 4px}
+h2{font-size:clamp(24px,4vw,30px);margin:0;line-height:1.15}
+h2+.it{margin:2px 0 14px;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:12px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:16px}
+.card h3{margin:0;font-size:19px;line-height:1.25}
+.card h3+.it{margin:0 0 10px;font-size:14px}
+.card ul{margin:0;padding:0;list-style:none}
+.card li{padding:7px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.4}
+.card li:first-child{border-top:0}
+.card li i{display:block;color:var(--muted);font-size:13.5px}
+.q{font-weight:600;color:var(--red)}
+.tag{display:inline-block;font-size:13px;font-weight:600;border-radius:8px;padding:2px 9px;margin:0 0 10px;background:var(--pine2)}
+.house{border-radius:20px;padding:18px 18px 6px;margin-bottom:12px;color:#fff}
+.house.s{background:var(--pine)}.house.m{background:#9e1b2c}
+.house h2{color:#fff}.house>.it{color:#ffffffc0;margin:2px 0 14px;font-size:15px}
+.house .card{border:0;margin-bottom:12px}
+.steps{counter-reset:n}
+.steps li{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start}
+.num{flex:none;min-width:30px;height:30px;padding:0 6px;border-radius:99px;background:var(--pine);color:#fff;display:grid;place-items:center;font-weight:800;font-size:14px}
+.m .num{background:#9e1b2c}
+.t{min-width:64px;height:auto;border-radius:10px;padding:3px 8px;background:var(--red);color:#fff;font-weight:800;font-size:14px;text-align:center}
+.tl{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:88px 1fr;gap:12px;align-items:start;background:var(--card);border:1.5px solid var(--line);border-radius:16px;padding:14px}
+.row .when{font-weight:800;font-size:18px;color:var(--red);line-height:1.2}
+.row .when small{display:block;font-size:12.5px;font-weight:600;color:var(--muted)}
+.row b{display:block;font-size:16px}
+.row p{margin:2px 0 0;font-size:15px}
+.row i{display:block;color:var(--muted);font-size:13.5px}
+.row.eat{background:var(--pine);color:#fff;border-color:var(--pine)}
+.row.eat .when,.row.eat i,.row.eat small{color:#f2c14e}
+.links{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px}
+.lk{display:block;text-decoration:none;color:var(--ink);background:var(--pine2);border-radius:18px;padding:16px;min-height:44px}
+.lk b{display:block;font-size:17px}
+.lk>span{display:block;font-size:14px;color:var(--muted)}
+.lk em{display:block}
+.lk em{display:inline-block;margin-top:8px;font-style:normal;font-weight:600;color:var(--red)}
+.note{background:var(--pine2);border-radius:14px;padding:12px 14px;font-size:15px;margin:0 0 12px}
+/* language */
+.i{display:block;font-style:italic;color:var(--muted);font-size:.88em;font-weight:400}
+.house .i,header .i{color:#ffffffc0}.row.eat .i{color:#f2c14e}
+[data-lang=vi] .i{display:none}
+[data-lang=it] .v{display:none}
+[data-lang=it] .i{font-style:normal;color:inherit;font-size:1em;font-weight:inherit}
+.day .i{color:#5b6b61}
+:root:not([data-lang=it]) nav .i,:root:not([data-lang=it]) .day .w .i{display:none}
+.meta span span{background:none;padding:0;border-radius:0}
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 18px}
+.pdf{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:99px;background:#c8102e;color:#fff;font-weight:700;font-size:15px;text-decoration:none;margin:0 0 18px 8px}
+.pdf .i{color:#fff}
+.pdf:focus-visible{outline:3px solid #f2c14e;outline-offset:2px}
+.pdfmsg{color:#f2c14e;font-size:14px;margin-left:8px}
+.lang{display:inline-flex;vertical-align:top;gap:4px;margin:0 0 18px;background:rgba(255,255,255,.12);border-radius:99px;padding:4px;width:max-content;max-width:100%;flex-wrap:wrap}
+.lang button{font:inherit;font-size:14px;font-weight:600;min-height:40px;padding:0 14px;border:0;border-radius:99px;background:transparent;color:#fff;cursor:pointer}
+.lang button[aria-pressed=true]{background:#fff;color:var(--pine)}
+.lang button:focus-visible{outline:3px solid #f2c14e}
+footer{margin:36px 0 40px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="lang" role="group" aria-label="Ngôn ngữ / Lingua"><button data-l="vi">Tiếng Việt</button><button data-l="it">Italiano</button><button data-l="both">Cả hai · Entrambe</button></div>
+<a class="pdf" id="pdf" href="Ke-hoach-nau-Giang-sinh.pdf" target="_blank" rel="noopener"><span class="v">Tải PDF để in</span><span class="i">Scarica il PDF da stampare</span></a><span id="pdfmsg" class="pdfmsg" aria-live="polite"></span>
+<h1><span class="v">Giáng sinh 2026</span><span class="i">Natale 2026</span></h1>
+<p class="it" style="margin:0"><span class="v">Bữa trưa Giáng sinh kiểu Việt: tất cả trong một trang</span><span class="i">Pranzo di Natale vietnamita: tutto in una pagina</span></p>
+<div class="meta"><span><span class="v">Trưa 25/12 lúc 12:00</span><span class="i">Pranzo il 25/12 alle 12:00</span></span><span><span class="v">6 người</span><span class="i">6 persone</span></span><span><span class="v">Nấu ở nhà mẹ Stefano</span><span class="i">Si cucina dalla mamma di Stefano</span></span></div>
+<div class="days" id="days"></div>
+</div></header>
+<nav><div class="wrap" id="nav"></div></nav>
+<main class="wrap">
+<section id="mon"><h2><span class="v">Món ăn</span><span class="i">Il menù</span></h2><p class="it"><span class="v">Cá chiên (frittura) do người khác mang</span><span class="i">La frittura di pesce la porta qualcun altro</span></p><div class="grid" id="dishes"></div></section>
+<section id="cho"><h2><span class="v">Đi chợ Chủ nhật 20/12</span><span class="i">La spesa, domenica 20/12</span></h2><p class="it">Iper Tosano, Colle Umberto · <span class="v" style="display:inline">khoảng</span><span class="i" style="display:inline">circa</span> €105–135</p>
+<p class="note"><span class="v">Hải sản và thịt về là cho vào ngăn đá ngay.</span><span class="i">Pesce e carne subito in freezer a casa.</span></p>
+<div class="grid" id="shop"></div></section>
+<section id="stefano"><div class="house s"><h2><span class="v">Nhà Stefano</span><span class="i">A casa di Stefano</span></h2><p class="it"><span class="v">Cất đồ, rã đông, cuốn gỏi cuốn</span><span class="i">Mettere via, scongelare, involtini freschi</span></p><div class="grid" id="hs"></div></div></section>
+<section id="me"><div class="house m"><h2><span class="v">Nhà mẹ Stefano</span><span class="i">A casa della mamma di Stefano</span></h2><p class="it"><span class="v">Nấu ngày 24, ăn ngày 25</span><span class="i">Si cucina il 24, si mangia il 25</span></p><div class="grid" id="hm"></div></div></section>
+<section id="ngay25"><h2><span class="v">Ngày 25: từng giờ</span><span class="i">Il 25, ora per ora</span></h2><p class="it"><span class="v">Trong bữa ăn chỉ còn luộc hoành thánh</span><span class="i">Durante il pranzo restano solo i ravioli da bollire</span></p><div class="tl" id="tl"></div></section>
+<section id="tailieu"><h2><span class="v">Bản in</span><span class="i">Da stampare</span></h2><div class="links" style="margin-top:14px"><a class="lk" href="Ke-hoach-nau-Giang-sinh.pdf" target="_blank" rel="noopener"><b><span class="v">Kế hoạch PDF 2 trang</span><span class="i">Piano in PDF, 2 pagine</span></b><span><span class="v">Nhà Stefano / nhà mẹ Stefano</span><span class="i">Casa di Stefano / casa della mamma</span></span><em><span class="v">Mở →</span><span class="i">Apri →</span></em></a></div></section>
+</main>
+<footer class="wrap"><span class="v">Lịch theo cách A (rã đông 23, nấu 24). Giờ có thể đổi khi Stefano và mẹ chọn xong. Đi đường giữa hai nhà tạm tính 30 phút.</span><span class="i">Programma secondo l'opzione A (scongelare il 23, cucinare il 24). Gli orari possono cambiare dopo la scelta di Stefano e della mamma. Tragitto tra le due case stimato in 30 minuti.</span></footer>
+<script>
+{
+const $=i=>document.getElementById(i);
+const T=(v,i)=>`<span class="v">${v}</span><span class="i">${i}</span>`;
+const L=p=>Array.isArray(p)?T(p[0],p[1]):p;
+
+const NAV=[["mon","Món ăn","Menù"],["cho","Đi chợ","Spesa"],["stefano","Nhà Stefano","Casa di Stefano"],["me","Nhà mẹ","Casa della mamma"],["ngay25","Ngày 25","Il 25"],["tailieu","PDF","PDF"]];
+$("nav").innerHTML=NAV.map(([h,v,i])=>`<a href="#${h}">${T(v,i)}</a>`).join("");
+
+const DAYS=[
+["20/12",["Chủ nhật","Domenica"],["Đi chợ, cất đồ ở nhà Stefano","Spesa, tutto a casa di Stefano"],"#c8102e",["Kim + Stefano","Kim + Stefano"],"#cho"],
+["23/12",["Thứ tư","Mercoledì"],["Sáng: Stefano chuyển đồ xuống ngăn mát. Tối: Kim tới.","Mattina: Stefano sposta tutto dal freezer al frigo. Sera: arriva Kim."],"#2f7a55",["Chỉ rã đông","Solo scongelare"],"#stefano"],
+["24/12",["Thứ năm","Giovedì"],["Nấu tất cả ở nhà mẹ Stefano, từ 9:00","Si cucina tutto dalla mamma, dalle 9:00"],"#9e1b2c",["~7–8 tiếng","~7–8 ore"],"#me"],
+["25/12",["Thứ sáu","Venerdì"],["Cuốn gỏi cuốn ở nhà Stefano, 12:00 ăn ở nhà mẹ","Involtini freschi da Stefano, pranzo alle 12 dalla mamma"],"#f2c14e",["Trưa 12:00","Pranzo 12:00"],"#ngay25"]];
+$("days").innerHTML=DAYS.map(([d,w,t,c,tag,h])=>`<a class="day" href="${h}" style="--c:${c}"><b>${d}</b><small>${L(w)}</small><span>${L(t)}</span><span class="w">${L(tag)}</span></a>`).join("");
+
+const DISH=[
+[["Chả giò","Involtini fritti"],["12 cuốn · 2/người","12 · 2 a persona"],[["Thịt xay 250 g, khoai lang, cà rốt, hành lá, 1 củ hành tây xào sơ","Macinato 250 g, patata dolce, carota, cipollotto, 1 cipolla saltata"],["Chấm nước chua ngọt đóng chai, không cần rau","Con salsa agrodolce in bottiglia, senza insalata"]]],
+[["Gỏi cuốn","Involtini freschi"],["12 cuốn · 2/người","12 · 2 a persona"],[["6 cuốn salsiccia xào ngũ vị hương + 6 cuốn porchetta","6 con salsiccia alle cinque spezie + 6 con porchetta"],["Tôm, bún, xà lách, bạc hà, húng quế, xoài xanh bào","Gamberi, vermicelli, lattuga, menta, basilico, mango acerbo a julienne"],["Sốt đậu phộng hoisin","Salsa hoisin e arachidi"]]],
+[["Hoành thánh nước","Ravioli in brodo"],["30 cục · 5/người","30 · 5 a persona"],[["Nhân 200 g thịt + 100 g tôm","Ripieno 200 g macinato + 100 g gamberi"],["Nước dùng từ 6 cục sườn, mỗi chén 1 cục","Brodo di 6 costine, 1 per ciotola"],["Không cải thìa, rắc hành phi","Senza pak choi, con cipolla fritta"]]],
+[["Cơm chiên thơm","Riso saltato nell'ananas"],["1 trái thơm lớn chẻ đôi","1 ananas grande a metà"],[["300 g gạo, 200 g tôm, 3 trứng, 300 g rau đông lạnh","300 g riso, 200 g gamberi, 3 uova, 300 g verdure surgelate"],["Mortadella 150 g thái hạt lựu","Mortadella 150 g a dadini"]]],
+[["Mực nhồi thịt","Calamari ripieni"],["6 con · 1/người","6 · 1 a persona"],[["Mực ~100 g/con, dài bằng lòng bàn tay","Calamari da ~100 g, lunghi come il palmo"],["Nhân 300 g thịt, mỡ, hành tím, hành lá; không gừng","Ripieno 300 g macinato, lardo, scalogno, cipollotto; niente zenzero"],["Giữ râu, gài tăm. Hấp ngày 24, chiên ngày 25","Tentacoli interi con stuzzicadenti. Vapore il 24, fritti il 25"]]]];
+$("dishes").innerHTML=DISH.map(([n,q,l])=>`<div class="card"><h3>${L(n)}</h3><span class="tag" style="margin-top:8px">${L(q)}</span><ul>${l.map(x=>`<li>${L(x)}</li>`).join("")}</ul></div>`).join("");
+
+const SHOP=[
+[["Rau củ quả","Frutta e verdura"],[[["Hành lá","Cipollotti"],["3 bó","3 mazzi"]],[["Hành tím","Scalogni"],["8 củ","8"]],[["Tỏi","Aglio"],["2 củ","2 teste"]],[["Khoai lang","Patata dolce"],["~150 g","~150 g"]],[["Cà rốt","Carote"],["2 củ","2"]],[["Hành tây","Cipolla"],["1 củ","1"]],[["Xà lách","Lattuga"],["1 cây","1 cespo"]],[["Bạc hà","Menta"],["1 bó","1 mazzetto"]],[["Xoài cứng, hơi xanh","Mango sodo, acerbo"],["2 trái","2"]],[["Thơm lớn","Ananas grande"],["1 trái 1,5–2 kg","1 da 1,5–2 kg"]],[["Chanh xanh","Lime"],["6 trái","6"]]]],
+[["Quầy thịt","Macelleria"],[[["Thịt heo xay","Macinato di maiale"],["750 g","750 g"]],[["Sườn heo","Costine di maiale"],["1 hộp 6 cục","1 vaschetta da 6"]],[["Porchetta thái lát","Porchetta affettata"],["100 g","100 g"]],[["Salsiccia","Salsiccia"],["1 cây ~100 g","1, ~100 g"]],[["Mỡ heo (lardo)","Lardo"],["50 g","50 g"]],[["Mortadella, 1 lát dày","Mortadella, 1 fetta spessa"],["150 g","150 g"]]]],
+[["Quầy cá","Pescheria"],[[["Mực ống (calamari)","Calamari"],["6 con ~100 g","6 da ~100 g"]],[["Tôm còn vỏ","Gamberi con guscio"],["~1 kg","~1 kg"]]]],
+[["Đồ khô và tủ lạnh","Dispensa e frigo"],[[["Gạo","Riso"],["300 g","300 g"]],[["Trứng","Uova"],["3 quả","3"]],[["Rau đông lạnh","Verdure surgelate"],["300 g","300 g"]],[["Bơ đậu phộng","Burro di arachidi"],["1 hũ nhỏ","1 vasetto"]],[["Đậu phộng rang","Arachidi tostate"],["100 g","100 g"]],[["Hành phi","Cipolla fritta"],["1 hũ","1 barattolo"]],[["Bột bắp","Amido di mais"],["1 gói","1 confezione"]],[["Dầu chiên","Olio per friggere"],["3 lít","3 litri"]],[["Tăm tre","Stuzzicadenti"],["1 hộp","1 scatola"]]]],
+[["Đồ châu Á","Prodotti asiatici"],[[["Bánh tráng 22 cm","Carta di riso 22 cm"],["1 gói","1 confezione"]],[["Vỏ chả giò","Sfoglia per involtini"],["1 gói","1 confezione"]],[["Vỏ hoành thánh","Sfoglia per wonton"],["1 gói","1 confezione"]],[["Nước chấm chua ngọt","Salsa sweet chili"],["1 chai","1 bottiglia"]],[["Bún khô","Vermicelli di riso"],["200 g","200 g"]],[["Tương hoisin","Salsa hoisin"],["1 lọ","1 vasetto"]],[["Ngũ vị hương","Cinque spezie"],["1 gói","1 bustina"]],[["Nước mắm","Salsa di pesce"],["nếu nhà hết","se finita"]],[["Húng quế Thái, ớt","Basilico thai, peperoncino"],["nếu có","se ci sono"]]]]];
+$("shop").innerHTML=SHOP.map(([n,l])=>`<div class="card"><h3 style="margin-bottom:8px">${L(n)}</h3><ul>${l.map(([a,q])=>`<li>${L([a[0]+' · <span class="q">'+q[0]+'</span>',a[1]+' · <span class="q">'+q[1]+'</span>'])}</li>`).join("")}</ul></div>`).join("");
+
+const step=(k,v,i)=>`<li><span class="num${k.length>2?" t":""}">${L(k)}</span><span>${T(v,i)}</span></li>`;
+const card=(h,tag,rows)=>`<div class="card"><h3 style="margin-bottom:8px">${L(h)}</h3>${tag?`<span class="tag">${L(tag)}</span>`:""}<ul class="steps">${rows.map(r=>step(...r)).join("")}</ul></div>`;
+$("hs").innerHTML=[
+card(["Chủ nhật 20: cất đồ","Domenica 20: mettere via"],"",[
+["1","Ngăn đá: mực, tôm (3 túi), thịt xay (250, 200, 300 g), sườn, salsiccia, porchetta, rau đông lạnh, vỏ bánh","Freezer: calamari, gamberi (3 sacchetti), macinato (250, 200, 300 g), costine, salsiccia, porchetta, verdure surgelate, sfoglie"],
+["2","Ngăn mát: mortadella, mỡ, trứng, cà rốt, chanh, xoài. Rau thơm gói khăn ẩm trong hộp kín","Frigo: mortadella, lardo, uova, carote, lime, mango. Erbe in carta umida, in un contenitore chiuso"],
+["3","Để ngoài: húng quế cắm ly nước, thơm, khoai lang, hành, tỏi, đồ khô","Fuori frigo: basilico in un bicchiere d'acqua, ananas, patata dolce, cipolle, aglio, dispensa"]]),
+card(["Thứ tư 23: rã đông","Mercoledì 23: scongelare"],["Không nấu gì","Niente cucina"],[
+["1","Sáng, Stefano: chuyển mực, tôm, thịt, sườn, salsiccia, porchetta xuống ngăn mát, đặt trong khay","Mattina, Stefano: calamari, gamberi, carne, costine, salsiccia, porchetta dal freezer al frigo, in un vassoio"],
+["2","Rau đông lạnh và vỏ bánh để nguyên ngăn đá","Verdure surgelate e sfoglie restano in freezer"],
+["3","Tối, Kim tới: kiểm tra đồ đã mềm, soạn 3 túi lạnh","Sera, arriva Kim: controllare lo scongelamento, preparare 3 borse frigo"]]),
+card(["Sáng 24: mang đi","Mattina 24: si porta tutto"],"",[
+["1","Túi lạnh 1: rau đông lạnh, vỏ chả giò, vỏ hoành thánh","Borsa frigo 1: verdure surgelate, sfoglie"],
+["2","Túi lạnh 2: mực, tôm, thịt, sườn, salsiccia, porchetta, mortadella, mỡ, trứng","Borsa frigo 2: calamari, gamberi, carne, costine, salsiccia, porchetta, mortadella, lardo, uova"],
+["3","Túi lạnh 3: rau, xoài, chanh, ớt, cà rốt","Borsa frigo 3: erbe, mango, lime, peperoncino, carote"],
+["4","Thùng: thơm, gạo, đồ khô, nước chấm, dầu, tăm","Scatola: ananas, riso, dispensa, salse, olio, stuzzicadenti"]]),
+card(["Tối 24 và sáng 25: gỏi cuốn","Sera 24 e mattina 25: involtini freschi"],["Cuốn ở nhà Stefano","Si fanno da Stefano"],[
+[["Tối 24","Sera 24"],"Mang về: tôm luộc, salsiccia, porchetta, sốt, bún, rau, xoài, bánh tráng","Si riportano: gamberi lessati, salsiccia, porchetta, salsa, vermicelli, erbe, mango, carta di riso"],
+["9:00","Luộc bún, rửa rau, bào xoài","Cuocere i vermicelli, lavare le erbe, mango a julienne"],
+["9:45","Cuốn 12 cuốn, xếp hộp, phủ khăn ẩm","Arrotolare 12 involtini, contenitore coperto da un panno umido"],
+["10:30","Đi sang nhà mẹ (gỏi cuốn ngoài tủ tối đa 2 tiếng)","Partenza per casa della mamma (max 2 ore fuori frigo)"]])].join("");
+
+$("hm").innerHTML=[
+card(["Thứ năm 24: buổi sáng","Giovedì 24: mattina"],["Tới khoảng 9:00","Arrivo verso le 9:00"],[
+["1","Nước dùng: chần sườn, ninh lửa nhỏ ~3 tiếng với hành tím nướng","Brodo: sbollentare le costine, ~3 ore a fuoco basso con scalogno arrostito"],
+["2","Cơm: nấu 300 g gạo, trải khay, cho tủ lạnh","Riso: cuocere 300 g, stendere su un vassoio, in frigo"],
+["3","Chả giò: xào hành tây, trộn nhân, cuốn 12 cuốn, cấp đông","Involtini fritti: cipolla saltata, ripieno, 12 involtini, in freezer"],
+["4","Hoành thánh: nhân thịt + tôm, gói 30 cục, cấp đông","Ravioli: ripieno carne + gamberi, 30 ravioli, in freezer"]]),
+card(["Thứ năm 24: buổi trưa, chiều","Giovedì 24: pomeriggio"],"",[
+["5","Mực nhồi: nhồi 3/4, gắn râu, gài tăm, hấp 12–15 phút, cất tủ lạnh","Calamari: riempire per 3/4, tentacoli con stuzzicadenti, vapore 12–15 min, frigo"],
+["6","Nhân gỏi cuốn: luộc tôm, xào salsiccia, thái porchetta, nấu sốt","Ripieno involtini freschi: gamberi lessati, salsiccia saltata, porchetta a fette, salsa"],
+["7","Cơm chiên thơm: chiên cơm, nhồi vào thơm, bọc giấy bạc, cất tủ lạnh","Riso all'ananas: saltare il riso, riempire l'ananas, alluminio, frigo"],
+["8","Nước dùng: lọc, nêm, nguội thì cất tủ lạnh","Brodo: filtrare, condire, quando è freddo in frigo"]]),
+card(["Cần có trong bếp","Serve in cucina"],"",[
+["✓","Lò nướng, xửng hấp, chảo sâu, nồi lớn ~4 lít","Forno, pentola a vapore, padella profonda, pentola grande ~4 l"],
+["✓","6 chén ăn nước, chỗ ngăn đá 2 khay, chỗ tủ lạnh","6 ciotole, spazio in freezer per 2 vassoi, spazio in frigo"]]),
+card(["Lưu ý an toàn","Sicurezza"],"",[
+["!","Đồ nấu xong cho tủ lạnh trong 2 tiếng","Il cibo cotto va in frigo entro 2 ore"],
+["!","Mực nhồi sống không để qua đêm: nhồi xong hấp luôn","Calamari ripieni crudi mai per la notte: cuocerli subito"]])].join("");
+
+const TL=[
+["9:00",["Nhà Stefano","Da Stefano"],["Chuẩn bị gỏi cuốn","Preparare gli involtini freschi"],["Luộc bún, rửa rau, bào xoài","Vermicelli, erbe, mango a julienne"]],
+["9:45",["Nhà Stefano","Da Stefano"],["Cuốn 12 gỏi cuốn","Arrotolare 12 involtini"],["Xếp hộp, phủ khăn ẩm, mang theo sốt","In un contenitore con panno umido, portare la salsa"]],
+["10:30","",["Đi sang nhà mẹ","Partenza per casa della mamma"],""],
+["11:00",["Nhà mẹ","Dalla mamma"],["Tới nơi","Arrivo"],["Gỏi cuốn vào tủ lạnh. Bắc nước dùng lửa nhỏ. Mực thấm khô, lăn bột bắp","Involtini in frigo. Brodo a fuoco basso. Calamari asciugati e passati nell'amido"]],
+["11:15",["Nhà mẹ","Dalla mamma"],["Cơm thơm vào lò","Riso all'ananas in forno"],["180°C","180°C"]],
+["11:20",["Nhà mẹ","Dalla mamma"],["Chiên chả giò, rồi chiên mực","Friggere gli involtini, poi i calamari"],["Cùng chảo dầu. Hạ lò 100°C, để mực vào giữ nóng cùng cơm thơm","Stesso olio. Forno a 100°C, calamari dentro a tenere caldo con il riso"]],
+["12:00","eat",["Khai vị: chả giò + gỏi cuốn","Antipasto: involtini fritti e freschi"],["Trong lúc ăn: nước dùng sôi lại, thả hoành thánh 6–7 phút","Intanto: brodo a bollore, ravioli surgelati 6–7 minuti"]],
+[["Sau đó","Poi"],"eat",["Hoành thánh nước, cơm chiên thơm","Ravioli in brodo, riso all'ananas"],["Mỗi chén 5 cục + 1 cục sườn","5 ravioli + 1 costina a ciotola"]],
+[["Cuối","Infine"],"eat",["Mực chiên + cá chiên","Calamari e frittura di pesce"],["Lấy mực từ lò ra, cắt khoanh, chấm nước chua ngọt","Calamari dal forno, a rondelle, con salsa agrodolce"]]];
+$("tl").innerHTML=TL.map(([w,p,b,t])=>`<div class="row${p==="eat"?" eat":""}"><div class="when">${L(w)}${p&&p!=="eat"?`<small>${L(p)}</small>`:""}</div><div><b>${L(b)}</b>${t?`<p>${L(t)}</p>`:""}</div></div>`).join("");
+
+
+
+const K="natale-hub-lang";
+let lang="vi";try{lang=localStorage.getItem(K)||"vi"}catch(e){}
+const set=l=>{lang=l;document.documentElement.dataset.lang=l==="both"?"":l;if(l==="both")delete document.documentElement.dataset.lang;document.querySelectorAll(".lang button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.l===l));try{localStorage.setItem(K,l)}catch(e){}};
+document.querySelector(".lang").addEventListener("click",e=>{const b=e.target.closest("button");if(b)set(b.dataset.l)});
+set(lang);
+const pdf=$("pdf"),msg=$("pdfmsg");let dl=null;
+window.claude?.use?.("downloads").then(d=>{dl=d}).catch(()=>{});
+pdf.addEventListener("click",async e=>{if(!dl)return;e.preventDefault();try{const r=await fetch(pdf.getAttribute("href"));await dl.save({filename:"Ke-hoach-nau-Giang-sinh.pdf",data:await r.blob()})}catch(err){msg.textContent=lang==="it"?"Download non riuscito":"Không tải được, thử lại"}});
+}
+</script>
+</body>
+</html>
